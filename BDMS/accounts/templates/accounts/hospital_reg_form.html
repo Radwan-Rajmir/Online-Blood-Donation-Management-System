@@ -1,0 +1,133 @@
+{% extends 'base.html' %}
+<html>
+{% block head %}
+<head>
+    <title>Hospital Registration Form</title>
+{% block style %}
+    {% load staticfiles %}
+    <link rel="stylesheet" href="{% static 'accounts/datedropper.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'accounts/hospital_reg.css'%}">
+{% endblock %}
+
+
+</head>
+{% endblock %}
+{%block body%}
+<h1>Hospital Registration Form</h1>
+<div class="registration">
+    <br>
+
+<form method="post" id="id_hospital_reg_form" >
+    {% csrf_token %}
+<div>
+    <label class="text" style="color:white; font-family: serif;font-size:18px;">User Name</label><br>
+    {{ form.username }}
+    <br><br>
+</div>
+    <div>
+    <label class="text1" style="color:white; font-family: serif;font-size:18px;" >Hospital Name</label><br>
+    {{ form.full_name }}
+        <br><br>
+</div>
+<div>
+    <label class="text2" style="color:white; font-family: serif;font-size:18px;">Email</label><br>
+    {{ form.email }}
+    <br><br>
+</div>
+<div>
+    <label class="text3" style="color:white; font-family: serif;font-size:18px;">District</label><br>
+    {{ form.district }}
+    <br><br>
+</div>
+<div>
+    <label class="text4" style="color:white; font-family: serif;font-size:18px;">Address</label><br>
+    {{ form.address }}
+    <br><br>
+</div>
+
+    <div>
+    <label class="text5" style="color:white; font-family: serif;font-size:18px;">Phone Number</label><br>
+    {{ form.phone }}
+        <br><br>
+</div>
+    <div>
+    <label class="text6" style="color:white; font-family: serif;font-size:18px;">Amount of A+ blood per bag</label><br>
+    {{ form.amount_of_A_positive_blood }}
+        <br><br>
+</div>
+    <div>
+    <label class="text7" style="color:white; font-family: serif;font-size:18px;">Amount of A- blood per bag</label><br>
+    {{ form.amount_of_A_negative_blood }}
+        <br><br>
+</div>
+     <div>
+    <label class="text8" style="color:white; font-family: serif;font-size:18px;">Amount of B+ blood per bag</label><br>
+    {{ form.amount_of_B_positive_blood }}
+         <br><br>
+</div>
+    <div>
+    <label class="text9" style="color:white; font-family: serif;font-size:18px;">Amount of B- blood per bag</label><br>
+    {{ form.amount_of_B_negative_blood }}
+        <br><br>
+</div>
+     <div>
+    <label class="text10" style="color:white; font-family: serif;font-size:18px;">Amount of AB+ blood per bag</label><br>
+    {{ form.amount_of_AB_positive_blood }}
+         <br><br>
+</div>
+    <div>
+    <label class="text11" style="color:white; font-family: serif;font-size:18px;">Amount of AB- blood per bag</label><br>
+    {{ form.amount_of_AB_negative_blood }}
+        <br><br>
+</div>
+     <div>
+    <label class="text12" style="color:white; font-family: serif;font-size:18px;">Amount of O+ blood per bag</label><br>
+    {{ form.amount_of_O_positive_blood }}
+         <br><br>
+</div>
+    <div>
+    <label class="text13" style="color:white; font-family: serif;font-size:18px;">Amount of O- blood per bag</label><br>
+    {{ form.amount_of_O_negative_blood }}
+        <br><br>
+</div>
+<div>
+    <label class="text14" style="color:white; font-family: serif;font-size:18px;" >Password</label><br>
+    {{ form.password1 }}
+    <br><br>
+</div>
+
+<div>
+    <label class="text15" style="color:white; font-family: serif;font-size:18px;">Retype password</label><br>
+
+    {{ form.password2 }}
+    <br><br>
+</div>
+
+    {% if form.non_field_errors %}
+    {% for error in form.non_field_errors %}
+<div>
+    {{ error }}
+</div>
+    {% endfor %}
+    {% endif %}
+
+    <button type="submit" id="submit">Registration</button>
+    <br><br>
+</form>
+
+
+</div>
+
+
+{% endblock %}
+
+
+
+{% block js %}
+
+
+
+
+
+{% endblock %}
+</html>

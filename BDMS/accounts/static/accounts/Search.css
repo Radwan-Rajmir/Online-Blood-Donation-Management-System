@@ -1,0 +1,150 @@
+*{
+margin: 0;
+padding:0;
+}
+body{
+background: url("vvvv.jpg") no-repeat center fixed;
+background-size: cover;
+}
+h1{
+text-align: center;
+color: white;
+background: rgba(0,0,0,0.5);
+padding: 15px;
+font-family: serif;
+
+}
+#search{
+width: 300px;
+padding: 40px;
+position: absolute;
+top: 57%;
+left: 50%;
+transform: translate(-50%,-50%);
+
+margin: auto;
+
+text-align: center;
+color: white;
+background-image: url("mmm.GIF");
+background-size: cover;
+border: 4px solid white;
+}
+#id_user_type{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_district{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_blood_group{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+.submit{
+width:100px;
+font-family: serif;
+font-size:18px;
+border:1px solid white;
+outline: 0;
+border-radius:5px;
+background: none;
+color: white
+
+}
+.text{
+position: relative;
+right: 70;
+}
+.text1{
+position: relative;
+right: 75;
+}
+.text2{
+position: relative;
+right: 55;
+}
+
+.donors{
+width: 430px;
+padding: 40px;
+position: absolute;
+top: 165%;
+left: 50%;
+transform: translate(-50%,-50%);
+
+margin: auto;
+
+text-align: left;
+color: white;
+background-image: url("nnn.jpg");
+border: 10px solid white;
+}
+.hospital{
+width: 430px;
+padding: 40px;
+position: absolute;
+top: 139%;
+left: 50%;
+transform: translate(-50%,-50%);
+
+margin: auto;
+
+text-align: left;
+color: white;
+background-image: url("nnn.jpg");
+border: 10px solid white;
+}
+.bank{
+width: 430px;
+padding: 40px;
+position: absolute;
+top: 139%;
+left: 50%;
+transform: translate(-50%,-50%);
+
+margin: auto;
+
+text-align: left;
+color: white;
+background-image: url("nnn.jpg");
+border: 10px solid white;
+}
+.line{
+width: 420px;
+position: relative;
+right: 40;
+border-width:10px;
+
+}
+
+.mark{
+text-align: center;
+color: white;
+background: rgba(0,0,0,0.5);
+padding: 8px;
+font-family: serif;
+position: absolute;
+top: 80%;
+left: 8%;
+right:8%;
+}

@@ -1,0 +1,261 @@
+*{
+margin: 0;
+padding:0;
+}
+body{
+background: url("vvvv.jpg") no-repeat center fixed;
+background-size: cover;
+}
+h1{
+text-align: center;
+color: white;
+background: rgba(0,0,0,0.5);
+padding: 15px;
+font-family: serif;
+
+}
+.registration{
+margin: auto;
+width: 50%;
+text-align: center;
+color: white;
+background: rgba(0,0,0,0.5);
+border: 2px solid white;
+}
+#id_username{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_full_name{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_email{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_district{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_address{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_phone{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_A_positive_blood{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_A_negative_blood{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_B_positive_blood{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_B_negative_blood{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_O_positive_blood{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_O_negative_blood{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_AB_positive_blood{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_AB_negative_blood{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+
+#id_password1{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+
+#id_password2{
+width: 50%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#submit{
+width:150px;
+font-family: serif;
+font-size:18px;
+border:1px solid white;
+outline: 0;
+border-radius:5px;
+background: none;
+color: white
+
+}
+.text{
+position: relative;
+right: 122;
+}
+.text1{
+position: relative;
+right: 107;
+}
+.text2{
+position: relative;
+right: 140;
+}
+.text3{
+position: relative;
+right: 135;
+}
+.text4{
+position: relative;
+right: 133;
+}
+.text5{
+position: relative;
+right: 105;
+}
+.text6{
+position: relative;
+right: 55;
+}
+.text7{
+position: relative;
+right: 55;
+}
+.text8{
+position: relative;
+right: 55;
+}
+.text9{
+position: relative;
+right: 55;
+}
+.text10{
+position: relative;
+right: 50;
+}
+.text11{
+position: relative;
+right: 50;
+}
+.text12{
+position: relative;
+right: 55;
+}
+.text13{
+position: relative;
+right: 55;
+}
+.text14{
+position: relative;
+right: 128;
+}
+.text15{
+position: relative;
+right: 100;
+}

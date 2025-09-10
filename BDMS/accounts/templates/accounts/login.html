@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% load static %}
+
+<html lang="en" dir="ltr">
+{% block head %}
+<head>
+
+    <link rel="stylesheet" type="text/css" href="{% static 'accounts/style.css'%}">
+</head>
+{% endblock %}
+
+{% block body %}
+<body>
+<div class="container">
+
+<form class="box" method="post">
+    <h1>Login</h1>
+    {% csrf_token %}
+    <input  id="id_username" name="username" type="text" placeholder="Username">
+    <input id="id_password" name="password" type="password" placeholder="Password" >
+    <input type="submit" value="Login">
+</form>
+</div>
+</body>
+{% endblock %}
+</html>

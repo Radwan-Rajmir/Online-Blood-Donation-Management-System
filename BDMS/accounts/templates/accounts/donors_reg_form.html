@@ -1,0 +1,123 @@
+{% extends 'base.html' %}
+<html>
+{% block head %}
+<head>
+    <title>Donors Registration Form</title>
+
+{% block style %}
+    {% load staticfiles %}
+    <link rel="stylesheet" href="{% static 'accounts/datedropper.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'accounts/donors_reg.css'%}">
+{% endblock %}
+
+</head>
+{% endblock %}
+{%block body%}
+<h1>Donors Registration Form</h1>
+<div class="registration">
+    <br>
+
+<form id="id_donors_reg_form" method="post" >
+    {% csrf_token %}
+
+<div >
+    <label class="text" style="color:white; font-family: serif;font-size:18px;">User Name</label>
+    <br>
+    <input  id="id_username" name="username" type="text" placeholder="Enter your Username"><br><br>
+</div>
+    <div>
+        <label class="text1" style="color:white;font-family: serif;font-size:18px;">Full Name</label>
+        <br>
+<input  id="id_full_name" name="full_name" type="text" placeholder="Enter your Full name"><br><br>
+    </div>
+
+    <div>
+        <label class="text2" style="color:white;font-family: serif;font-size:18px;">Email</label>
+        <br>
+    <input  id="id_email" name="email" type="text" placeholder="Email..."><br><br>
+    </div>
+<div>
+    <label class="text3" style="color:white;font-family: serif;font-size:18px;">District</label>
+    <br>
+    {{ form.district }}
+    <br>
+    <br>
+</div>
+<div>
+    <label class="text4" style="color:white;font-family: serif;font-size:18px;">Address</label>
+    <br>
+    <input  id="id_address" name="address" type="text" placeholder="Enter your Address"><br><br>
+</div>
+  <div>
+      <label class="text5" style="color:white;font-family: serif;font-size:18px;">Age</label>
+      <br>
+    <input  id="id_age" name="age" type="number" placeholder="Age"><br><br>
+  </div>
+    <div>
+    <label class="text6" style="color:white;font-family: serif;font-size:18px;">Sex</label>
+        <br>
+    {{ form.sex }}
+        <br><br>
+</div>
+    <div>
+    <label class="text7" style="color:white;font-family: serif;font-size:18px;">Blood Group</label>
+        <br>
+    {{ form.blood_group }}
+        <br><br>
+</div>
+<div>
+    <label class="text8" style="color:white;font-family: serif;font-size:18px;" >Last Date of Blood Donation</label>
+    <br>
+    <input type="text" name="last_date_of_blood_donation" placeholder="Enter date" maxlength="20" required="" id="date_dropper" data-large-mode="true" data-large-default="true" data-modal="true" data-format="Y-m-d">
+     <br><br>
+</div>
+    <div>
+    <label class="text9" style="color:white;font-family: serif;font-size:18px;" >Phone Number</label>
+        <br>
+    {{ form.phone }}
+        <br><br>
+</div>
+<div>
+    <label class="text10" style="color:white;font-family: serif;font-size:18px;">Password</label>
+    <br>
+    {{ form.password1 }}
+    <br><br>
+</div>
+
+<div>
+    <label class="text11" style="color:white;font-family: serif;font-size:18px;">Retype password</label>
+    <br>
+    {{ form.password2 }}
+    <br><br>
+</div>
+
+    {% if form.non_field_errors %}
+    {% for error in form.non_field_errors %}
+<div>
+    {{ error }}
+</div>
+    {% endfor %}
+    {% endif %}
+
+    <button type="submit" id="submit">Registration</button>
+    <br><br>
+</form>
+
+
+</div>
+
+
+{% endblock %}
+
+
+
+{% block js %}
+    <script src="{% static 'accounts/datedropper.js' %}"></script>
+
+
+    <script>
+        $('#date_dropper').dateDropper();
+    </script>
+
+{% endblock %}
+</html>

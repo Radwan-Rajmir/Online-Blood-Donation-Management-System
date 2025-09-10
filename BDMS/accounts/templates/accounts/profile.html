@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+{% block style %}
+    {% load staticfiles %}
+    <link rel="stylesheet" href="{% static 'accounts/datedropper.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'accounts/profile.css'%}">
+{% endblock %}
+{% block body %}
+<div class="profile">
+<h1>Profile</h1>
+
+
+<div id="donors">
+{% ifequal request.user.user_type 'Donors' %}
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">User Name : {{ request.user }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Full Name : {{ request.user.full_name }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Email : {{ request.user.email }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Phone : {{ request.user.phone }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">District : {{ request.user.district }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Address : {{ request.user.address }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Age : {{ request.user.age }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Sex : {{ request.user.sex }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Blood Group : {{ request.user.blood_group }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Last Date of Blood Donation : {{ request.user.last_date_of_blood_donation }}</p>
+
+{% endifequal %}
+</div>
+<div id="hospital">
+{% ifequal request.user.user_type 'Hospital' %}
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">User Name : {{ request.user }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Hospital Name : {{ request.user.full_name }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Email : {{ request.user.email }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Phone : {{ request.user.phone }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">District : {{ request.user.district }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Address : {{ request.user.address }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of A+ blood per bag : {{ request.user.amount_of_A_positive_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of A- blood per bag : {{ request.user.amount_of_A_negative_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of B+ blood per bag : {{ request.user.amount_of_B_positive_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of B- blood per bag : {{ request.user.amount_of_B_negative_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of O+ blood per bag : {{ request.user.amount_of_O_positive_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of O- blood per bag : {{ request.user.amount_of_O_negative_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of AB+ blood per bag : {{ request.user.amount_of_AB_positive_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of AB- blood per bag : {{ request.user.amount_of_AB_negative_blood }}</p>
+
+{% endifequal %}
+</div>
+<div id="bank">
+{% ifequal request.user.user_type 'Blood Bank' %}
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">User Name : {{ request.user }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Blood Bank Name : {{ request.user.full_name }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Email : {{ request.user.email }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Phone : {{ request.user.phone }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">District : {{ request.user.district }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Address : {{ request.user.address }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of A+ blood per bag : {{ request.user.amount_of_A_positive_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of A- blood per bag  :{{ request.user.amount_of_A_negative_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of B+ blood per bag : {{ request.user.amount_of_B_positive_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of B- blood per bag : {{ request.user.amount_of_B_negative_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of O+ blood per bag : {{ request.user.amount_of_O_positive_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of O- blood per bag : {{ request.user.amount_of_O_negative_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of AB+ blood per bag : {{ request.user.amount_of_AB_positive_blood }}</p>
+<p class="text4" style="color:white; font-family: serif;font-size:18px;">Amount of AB- blood per bag : {{ request.user.amount_of_AB_negative_blood }}</p>
+
+{% endifequal %}
+</div>
+
+</div>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block style %}
+    {% load staticfiles %}
+    <link rel="stylesheet" href="{% static 'accounts/datedropper.css' %}">
+    <link rel="stylesheet" type="text/css" href="{% static 'accounts/about_us.css'%}">
+{% endblock %}
+<h1>about us</h1>
+<head>
+{% block head %}
+    <title>about us</title>
+{% endblock %}
+</head>
+    <body>
+{% block body %}
+<div class="container" id="about">
+    <ul>
+
+        <li  class="arrow" style="color:red;font-family:Bodoni MT Black ;font-size:24px;  ">If you’re a blood donor, you’re a hero to someone,<br> somewhere, who received your gracious gift of life.</li><br>
+        <li class="arrow" style="color:red;font-family: Bodoni MT Black ;font-size:24px;">Your blood donation is the best social help.</li><br>
+        <li class="arrow" style="color:red;font-family: Bodoni MT Black ;font-size:24px;">Donate blood and get real blessings.</li><br>
+        <li class="arrow" style="color:red;font-family: Bodoni MT Black ;font-size:24px;">Blood donation is the real act of humanity.</li><br>
+        <li class="arrow" style="color:red;font-family: Bodoni MT Black ;font-size:24px;">So . . .</li>
+    </ul>
+</div>
+{% endblock %}
+</body>

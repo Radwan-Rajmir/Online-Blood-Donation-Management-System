@@ -1,0 +1,264 @@
+*{
+margin: 0;
+padding:0;
+}
+body{
+background: url("vvvv.jpg") no-repeat center fixed;
+background-size: cover;
+}
+h1{
+text-align: center;
+color: white;
+background: rgba(0,0,0,0.5);
+padding: 15px;
+font-family: serif;
+
+}
+.donors{
+width: 350px;
+padding: 40px;
+position: absolute;
+top: 106%;
+left: 50%;
+transform: translate(-50%,-50%);
+margin: auto;
+
+text-align: left;
+color: white;
+background-image: url("nnn.jpg");
+background-size: cover;
+border: 2px solid white;
+}
+.hospital{
+width: 350px;
+padding: 40px;
+position: absolute;
+top: 132%;
+left: 50%;
+transform: translate(-50%,-50%);
+margin: auto;
+
+text-align: left;
+color: white;
+background-image: url("nnn.jpg");
+background-size: cover;
+border: 2px solid white;
+}
+.bank{
+width: 350px;
+padding: 40px;
+position: absolute;
+top: 132%;
+left: 50%;
+transform: translate(-50%,-50%);
+margin: auto;
+
+text-align: left;
+color: white;
+background-image: url("nnn.jpg");
+background-size: cover;
+border: 2px solid white;
+}
+#id_username{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_full_name{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_email{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_district{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_address{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_age{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_blood_group{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_date_dropper{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#date_dropper{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_phone{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_sex{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+.submit{
+width:100px;
+font-family: serif;
+font-size:18px;
+border:1px solid white;
+outline: 0;
+border-radius:5px;
+background: none;
+color: white
+text-align: center;
+position: relative;
+right: -60;
+}
+#id_amount_of_A_positive_blood{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_A_negative_blood{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_B_positive_blood{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_B_negative_blood{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_AB_positive_blood{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_AB_negative_blood{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_O_positive_blood{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
+#id_amount_of_O_negative_blood{
+width: 100%;
+padding: 5px;
+border-radius: 5px;
+border: 1px solid white;
+outline: 0;
+font-family: serif;
+font-size:18px;
+background: none;
+}
